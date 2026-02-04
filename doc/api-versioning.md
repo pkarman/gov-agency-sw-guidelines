@@ -52,7 +52,7 @@ GET /v1/foo/
 ## Service contracts
 
 Use the [OpenAPI](https://learn.openapis.org/) standard, version
-[3.2.0](https://spec.openapis.org/oas/v3.2.0.html) or newer.
+[3.1.0](https://spec.openapis.org/oas/v3.1.0.html) or newer.
 
 Self-host your OpenAPI documentation at `/.well-known/api-catalog/` per
 [RFC 9727](https://datatracker.ietf.org/doc/rfc9727/). This allows any consumer to discover the
