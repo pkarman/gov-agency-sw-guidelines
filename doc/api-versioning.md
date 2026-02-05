@@ -6,6 +6,9 @@ loosely coupled.
 
 This document lays out patterns for versioning microservice APIs and how to document them.
 
+For more background, consult the [White House API standards](https://github.com/WhiteHouse/api-standards)
+and the [18F API Standards](https://github.com/18F/api-standards).
+
 We assume all new APIs will use JSON.
 
 ## API versioning
